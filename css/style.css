@@ -1,0 +1,75 @@
+ /* start header home  */
+
+header{
+  background: url(../img-20260513T071748Z-3-001/img/download.jpg);
+background-size: cover;
+padding-top: 60px;
+height: 800px;
+}
+ 
+  .squire {
+   
+    margin-top: 200px;
+    margin-left: 200px;
+    background-color: #69B393;
+    color: white;
+    font-size: 32px;
+  
+    border-radius: 20px;
+
+}
+  @media   (max-width: 991px) {
+    header{
+      background-position: right;
+      height:fit-content ;
+      padding: 70px 30px;
+    
+    }
+  .squire{
+    margin: auto;
+    width:75% ;
+    
+  }}
+
+ /* end header home  */
+ 
+/* start main home  */
+main hr{
+    background-color: red;
+    margin: auto;
+    width: 150px;
+    height: 2px;
+}
+/* end main home  */
+
+/* starttouch home  */
+.touch{
+    background: url(../img-20260513T071748Z-3-001/img/Path\ 62.png) , url(../img-20260513T071748Z-3-001/img/i-love-my-job-so-much_329181-2178.png);
+height: 600px;
+background-size: cover;
+padding-top: 60px;
+}
+@media   (max-width: 768px) {
+  .touch {
+    height: fit-content;
+  }
+}
+/* starttouch home  */
+
+/* start footer home  */
+footer{
+height: fit-content;
+background-color: rgb(81, 106, 81);
+padding-top: 60px;
+border-radius: 100px 100px 0 0;
+}
+footer h3{
+    color: rgb(255, 162, 0);
+}
+@media (max-width: 768px) {
+  footer   {
+    font-size: 25px;
+    
+  }}
+/* end home home  */
+

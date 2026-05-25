@@ -1,0 +1,23 @@
+.cntr{
+  top: 40%;
+  visibility: visible !important;
+  
+}
+.cir{
+    width: 20px !important;
+    height: 20px !important;
+    border-radius: 50%;
+}
+@media (max-width:970px) {
+    .cntr{
+  top: 20%;
+  
+}
+.cir{
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+}
+    
+}
+
